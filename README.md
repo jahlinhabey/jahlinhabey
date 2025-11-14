@@ -16,11 +16,11 @@ Here are some ideas to get you started:
 #### 🏆 GitHub Trophies
 <div align="center">
 
-  <img src="https://github-profile-trophy-ahmed.vercel.app/?username=mohamed20384&theme=onestar&no-bg=true&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy-ahmed.vercel.app/?username=jahlinhabey&theme=onestar&no-bg=true&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
 
   <br><br>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamed20384&layout=compact&langs_count=6&theme=highcontrast" height="125" /> &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jahlinhabey&layout=compact&langs_count=6&theme=highcontrast" height="125" /> &nbsp;
   <img src="https://streak-stats.demolab.com/?user=a-hemeda&theme=highcontrast" height="125" />
 
   <br><br>
